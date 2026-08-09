@@ -99,11 +99,12 @@ CorrelationPlot.png             Sample output — correlation heatmap
 ## Team
 
 Built as a vocational training project by 
+```
 Pratyush Tarania(myself)
 Arpita Priyadarshini Sahoo(https://github.com/arpita99-ssy/arpita99-ssy)
 Tadvab Pradhan
 Abhipsa Khatwa
-
+```
 ## License
 
 This project is licensed under the MIT License — see the LICENSE file for details.
