@@ -100,10 +100,10 @@ CorrelationPlot.png             Sample output — correlation heatmap
 
 Built as a vocational training project by 
 Pratyush Tarania(myself)
-Arpita Priyadarshini Sahoo()
+Arpita Priyadarshini Sahoo(https://github.com/arpita99-ssy/arpita99-ssy)
 Tadvab Pradhan
 Abhipsa Khatwa
 
 ## License
 
-[Add a license, e.g. MIT, if you'd like others to be able to reuse this]
+This project is licensed under the MIT License — see the LICENSE file for details.
