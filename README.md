@@ -98,7 +98,11 @@ CorrelationPlot.png             Sample output — correlation heatmap
 
 ## Team
 
-Built as a vocational training project by [add your name and teammates' names/GitHub handles here].
+Built as a vocational training project by 
+Pratyush Tarania(myself)
+Arpita Priyadarshini Sahoo()
+Tadvab Pradhan
+Abhipsa Khatwa
 
 ## License
 
